@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AppNazaPrueba</string>
+    <string name="error_de_comunicacion_servidor">Error de comunicacion con el servidor</string>
+</resources>
